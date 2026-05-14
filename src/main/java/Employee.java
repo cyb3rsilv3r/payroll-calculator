@@ -74,7 +74,7 @@ public class Employee {
                 fileWriter.write(writtenFile);
                 fileWriter.newLine();
 
-                line = reader.readLine();
+
         }// END OF WHILE LOOP
             fileWriter.close();
             reader.close();
